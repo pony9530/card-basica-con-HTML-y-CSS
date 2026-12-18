@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style>
+		body{
+			background-color: #FAFAFA;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			margin: 0;
+			height: 100vh;
+		}
+		.card{
+			width: 300px;
+			height: 400px;
+			background-color: white;
+			box-shadow: 0px 3px 6px rgba(0,0,0,0.16),
+				0px 3px 6px rgba(0,0,0,0.23);
+			border-radius: 8px;
+			transition: transform 0.3s ease;
+			margin: 16px;
+		}
+		.card-imagen img{
+			width: 100%;
+			border-top-left-radius: 8px;
+			border-top-right-radius: 8px;
+		}
+		.card-contenido p{
+			margin: 32px;
+		}
+		.card-accion a{
+			text-decoration: none;
+			margin: 32px;
+			color: #007BFF;
+		}
+		.card-accion a:hover{
+			color: #0056B3;
+		}
+		hr{
+			border: none;
+			background-color: #DDDDDD;
+			height: 1px;
+		}
+		.card:hover{
+			transform: scale(1.05);
+		}
+	</style>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>card</title>
+</head>
+<body>
+
+	<div class="card">
+		<div class="card-imagen">
+			<img src="imagen.jpg">
+		</div>
+		<div class="card-contenido">
+			<p>
+				Una montaña es una elevación natural del terreno, significativamente más alta que su entorno, con pendientes pronunciadas y ecosistemas propios.
+			</p>
+		</div>
+		<hr>
+		<div class="card-accion">
+			<a href="#">Este es un enlace</a>
+		</div>
+	</div>
+
+	<div class="card">
+		<div class="card-imagen">
+			<img src="imagen.jpg">
+		</div>
+		<div class="card-contenido">
+			<p>
+				Una montaña es una elevación natural del terreno, significativamente más alta que su entorno, con pendientes pronunciadas y ecosistemas propios.
+			</p>
+		</div>
+		<hr>
+		<div class="card-accion">
+			<a href="#">Este es un enlace</a>
+		</div>
+	</div>
+
+	<div class="card">
+		<div class="card-imagen">
+			<img src="imagen.jpg">
+		</div>
+		<div class="card-contenido">
+			<p>
+				Una montaña es una elevación natural del terreno, significativamente más alta que su entorno, con pendientes pronunciadas y ecosistemas propios.
+			</p>
+		</div>
+		<hr>
+		<div class="card-accion">
+			<a href="#">Este es un enlace</a>
+		</div>
+	</div>
+
+
+</body>
+</html>
